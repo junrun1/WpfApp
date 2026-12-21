@@ -16,6 +16,8 @@ C# / .NET Framework 4.8、WPF、XAML、MVVM、LiveCharts 0.9.7、NModbus4 2.1.0
 ## 运行
 用 Visual Studio 打开 `WpfApp.slnx`，还原 NuGet 包后编译运行。
 默认使用本地模拟数据，无需设备。
+<img width="899" height="488" alt="image" src="https://github.com/user-attachments/assets/9ee489e8-f136-412d-8b04-a4b3a538adc5" />
+
 
 ## Modbus TCP 寄存器映射
 从站地址 127.0.0.1，端口 502，从站 ID 1，功能码 03 读取 4 个保持寄存器：
